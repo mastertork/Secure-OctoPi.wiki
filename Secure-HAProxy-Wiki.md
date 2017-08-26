@@ -1,8 +1,6 @@
-# Secure-HAProxy Wiki
 
-A more secure configuration for HAProxy when setting up your Octoprint instance on a Raspberry Pi.
-
-If you know what you're doing, just take my [haproxy.cfg](/haproxy.cfg) and copy it to your Pi.
+## Quick and Dirty
+If you know what you're doing, just take my [haproxy.cfg](/haproxy.cfg) and copy it to your Pi in the `/etc/haproxy/haproxy.cfg` folder.
 You will need to create a directory `/var/empty` and `chmod 0` it for the jail.
 
 For the rest....keep on reading :)
