@@ -1,6 +1,6 @@
 
 ## Quick and Dirty
-If you know what you're doing, just take my [haproxy.cfg](/mastertork/Secure-Octopi/haproxy.cfg) and copy it to your Pi in the `/etc/haproxy/haproxy.cfg` folder.
+If you know what you're doing, just take my [haproxy.cfg](/mastertork/Secure-OctoPi/blob/master/haproxy.cfg) and copy it to your Pi in the `/etc/haproxy/haproxy.cfg` folder.
 You will need to create a directory `/var/empty` and `chmod 0` it for the jail.
 
 For the rest....keep on reading :)
@@ -18,7 +18,7 @@ Once your Pi is up to date ensure that HAProxy is installed.
 sudo apt install haproxy
 ```
 ## Create a Jail for HAProxy
-In my [haproxy.cfg](/mastertork/Secure-Octopi/haproxy.cfg) file it tells haproxy to drop its privleges and jail itself to an empty directory without any access permissions.  This is for the unlikely event that someone discovers an exploit in HAProxy and manages to break into your system.  THey will have no privleges and no access to any system files.  The safer the better :)
+In my [haproxy.cfg](/mastertork/Secure-OctoPi/blob/master/haproxy.cfg) file it tells haproxy to drop its privleges and jail itself to an empty directory without any access permissions.  This is for the unlikely event that someone discovers an exploit in HAProxy and manages to break into your system.  THey will have no privleges and no access to any system files.  The safer the better :)
 
 Make your directory and `chmod 0` to remove permissions.  If this failed you `echo` will print it on your screen.  You may need to append `sudo` before the command if this fails.
 ```
@@ -38,7 +38,7 @@ The HAProxy config file can be found at `/etc/haproxy/haproxy.cfg`.  Edit the co
 ```
 sudo nano /etc/haproxy/haproxy.cfg
 ```
-At this point you can copy and paste the [haproxy.cfg](/haproxy.cfg) I provided.
+At this point you can copy and paste the [haproxy.cfg](/mastertork/Secure-OctoPi/blob/master/haproxy.cfg) I provided.
 ```
 global
         maxconn 4096
