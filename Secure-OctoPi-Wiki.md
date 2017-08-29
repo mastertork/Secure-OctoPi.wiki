@@ -34,7 +34,13 @@ There are a number of imporvements made in this config file
   +optionally you can open port `9080` to allow anonomys viewers to your webcam
   +webcam stream can be found at <your-ip-address>/webcam
 
-The HAProxy config file can be found at `/etc/haproxy/haproxy.cfg`.  Edit the config file with nano.
+The HAProxy config file can be found at `/etc/haproxy/haproxy.cfg`.  Make a backup of your old 'haproxy.cfg'
+
+```
+sudo mv /etc/haproxy/haproxy.cfg /etc/haproxy/haproxy.cfg.bak
+
+```
+Then create a new config file with nano.
 ```
 sudo nano /etc/haproxy/haproxy.cfg
 ```
