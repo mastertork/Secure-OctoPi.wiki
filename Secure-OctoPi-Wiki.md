@@ -14,7 +14,7 @@ sudo apt update
 ```
 Then 
 ```
-sudo apt update
+sudo apt upgrade
 ```
 Once your Pi is up to date ensure that HAProxy is installed. 
 **Note: The OctoPi image comes with HAProxy pre-installed.**
