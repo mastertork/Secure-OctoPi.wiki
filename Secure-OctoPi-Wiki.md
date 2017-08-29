@@ -27,6 +27,7 @@ mkdir /var/empty && chmod 0 /var/empty || echo "Failed"
 
 ## Edit or Replace the Config File
 There are a number of imporvements made in this config file
+
   +uses port `443` for traffic
   +incorperates HTTPS and SSL
   +jails HAProxy in a chroot with no privledges or access to files
