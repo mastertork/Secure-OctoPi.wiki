@@ -10,7 +10,11 @@ For the rest....keep on reading :)
 ## Getting Started
 Before pointing your Raspberry Pi internet facing, lets make sure it is up to date and secure.
 ```
-sudo apt update && apt upgrade
+sudo apt update
+```
+Then 
+```
+sudo apt update
 ```
 Once your Pi is up to date ensure that HAProxy is installed. 
 **Note: The OctoPi image comes with HAProxy pre-installed.**
