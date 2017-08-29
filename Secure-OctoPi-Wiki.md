@@ -38,7 +38,6 @@ The HAProxy config file can be found at `/etc/haproxy/haproxy.cfg`.  Make a back
 
 ```
 sudo mv /etc/haproxy/haproxy.cfg /etc/haproxy/haproxy.cfg.bak
-
 ```
 Then create a new config file with nano.
 ```
