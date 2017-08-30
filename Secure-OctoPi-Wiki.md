@@ -29,7 +29,7 @@ Make your directory and `chmod 0` to remove permissions.  If this failed you `ec
 mkdir /var/empty && chmod 0 /var/empty || echo "Failed"
 ```
 
-## Edit or Replace the Config File
+## Setup the Config File
 There are a number of imporvements made in this config file
 
   * uses port `443` for traffic
