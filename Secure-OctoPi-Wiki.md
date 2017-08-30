@@ -137,6 +137,7 @@ and/or
 sudo reboot -n
 ```
 You're done!!
+
 Use "whats my IP" to find your IP address.  Or setup a dynamic DNS service to give your Pi a domain name.  Navigate to it by typing `https://<your ip address>` or `https://<your ddns domain>`.  The `https://` prefix is the important part.  Otherwise Octorprint will not load
 
 Now to set up a dynamic dns service so you can find your octopi online...
