@@ -8,7 +8,7 @@ For the rest....keep on reading :)
 
 
 ## Getting Started
-Before pointing your Raspberry Pi internet facing, lets make sure it is up to date and secure.
+Before pointing your Raspberry Pi internet facing, lets make sure it is up to date and secure.  SSH into your Pi (Putty for windows users, terminal for Mac and Linux), or plug your Pi into a monitor and open terminal.
 ```
 sudo apt update
 ```
@@ -132,4 +132,9 @@ Restart HAProxy or just plain reboot your Pi.
 ```
 sudo service haproxy restart
 ```
+and/or
+```
+sudo reboot -n
+```
 You're done!!
+Now to set up a dynamic dns service so you can find your octopi online...
