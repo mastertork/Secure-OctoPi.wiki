@@ -32,17 +32,17 @@ mkdir /var/empty && chmod 0 /var/empty || echo "Failed"
 ## Edit or Replace the Config File
 There are a number of imporvements made in this config file
 
-  *uses port `443` for traffic
+  * uses port `443` for traffic
 
-  *incorporates HTTPS and SSL
+  * incorporates HTTPS and SSL
 
-  *jails HAProxy in a chroot with no privileges or access to files
+  * jails HAProxy in a chroot with no privileges or access to files
 
-  *forces authentication from all internet bound traffic before reaching your Octoprint control
+  * forces authentication from all internet bound traffic before reaching your Octoprint control
 
-  *optionally you can open port `9080` to allow anonomys viewers to your webcam
+  * optionally you can open port `9080` to allow anonymous viewers to your webcam
 
-  *webcam stream can be found at <your-ip-address>/webcam
+  * webcam stream can be found at <your-ip-address>/webcam
 
 The HAProxy config file can be found at `/etc/haproxy/haproxy.cfg`.  Make a backup of your old 'haproxy.cfg'
 
