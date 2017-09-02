@@ -37,3 +37,5 @@ Under `Localisation` I usually setup my keyboard layout and timezone.  By defaul
 Next I will go to `Advanced Options` and choose `Memory Split`.  Memory split defines how much RAM will be reserved for your GPU.  Since we are using this in a headless mode is will change this number to `5`.  If for some reason you are using your pi plugged into a display as well as OctoPi, leave this setting as is.
  
 When you are done choose `Finish`.  It will ask you to reboot, of course allow it, then log in via SSH again using username `pi` and the new password you just setup.
+
+**Next Step: [Getting Started](https://github.com/mastertork/Secure-OctoPi/wiki/Configuring-HAProxy)**
