@@ -1,1 +1,0 @@
-Next Page [Configuring HAProxy](https://github.com/mastertork/Secure-OctoPi/wiki/Configuring-HAProxy)
