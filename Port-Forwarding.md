@@ -32,4 +32,4 @@ You will be setting up a port forward rule for the IP address you assigned your 
 
 I set up the HAProxy config file to also allow you to forward port `9080` to your OctoPi.  If you choose to do this simply create a second port forwarding.  This time choose port `9080` for all incoming and outgoing ranges.  If you choose to forward this port it will display your webcam stream **only**.  There will be no password protection on this port either, but your OctoPi will remain secure, as only the webcam is visible.  Use this option only if you want to allow anonymous viewing of your webcam, i.e. friends or family.
 
-Next Step: [Accessing from the Web](https://github.com/mastertork/Secure-OctoPi/wiki/Accessing-from-the-Web)
+**Next Step: [Accessing from the Web](https://github.com/mastertork/Secure-OctoPi/wiki/Accessing-from-the-Web)**
