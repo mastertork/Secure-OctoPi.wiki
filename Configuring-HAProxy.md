@@ -1,26 +1,3 @@
-
-## Quick and Dirty
-If you know what you're doing, just take my [haproxy.cfg](/mastertork/Secure-OctoPi/blob/master/haproxy.cfg) and copy it to your Pi in the `/etc/haproxy/haproxy.cfg` folder.
-You will need to create a directory `/var/empty` and `chmod 0` it for the jail.
-
-For the rest....keep on reading :)
-
-
-
-## Getting Started
-Before pointing your Raspberry Pi internet facing, lets make sure it is up to date and secure.  SSH into your Pi (Putty for windows users, terminal for Mac and Linux), or plug your Pi into a monitor and open terminal.
-```
-sudo apt update
-```
-Then 
-```
-sudo apt upgrade
-```
-Once your Pi is up to date ensure that HAProxy is installed. 
-**Note: The OctoPi image comes with HAProxy pre-installed.**
-```
-sudo apt install haproxy
-```
 ## Create a Jail for HAProxy
 In my [haproxy.cfg](/mastertork/Secure-OctoPi/blob/master/haproxy.cfg) file it tells haproxy to drop its privleges and jail itself to an empty directory without any access permissions.  This is for the unlikely event that someone discovers an exploit in HAProxy and manages to break into your system.  THey will have no privleges and no access to any system files.  The safer the better :)
 
