@@ -96,14 +96,10 @@ userlist inetusers
 ```
 Replace `[user]` and `[password]` on the last line with your desired credentials
 
-##  Reboot/Restart
-Restart HAProxy or just plain reboot your Pi.
+##  Restart the HAProxy Service
+You will need to restart the HAProxy service in order for your changes to take effect.
 ```
 sudo service haproxy restart
-```
-and/or
-```
-sudo reboot -n
 ```
 
 **Next Step: [Port Forwarding](https://github.com/mastertork/Secure-OctoPi/wiki/Port-Forwarding)**
