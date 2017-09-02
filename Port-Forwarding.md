@@ -2,6 +2,9 @@
 
 Now that your OctoPi is setup to accept connections from the internet its time to setup your router to forward these requests to your OctoPi.  We do this by setting up what is called a `Port Forward`.  By default your router allows all **outgoing** connections from your home network to the internet.  But any **incoming** connections are rejected.  This where we have a problem.  We need to accept **incoming** connections directed to our OctoPi in order to access it remotely.  We do this by setting up a `Port Forward` rule on your router.  Basically it's an exception in your router's firewall to say "any **incoming** connections on port `443` will be accepted and forwarded to IP address `192.168.1.150`".
 
+
+I will do my best to explain the steps ahead, although being I do not know the brand or model of your particular router I will attempt to generalize the steps.  [Portforward.com](https://portforward.com/) is an excellent resource where you can look up your specific router and find detailed instructions on how to setup a static IP address and how to setup a port forward.  If your router is not listed on [portforward.com](https://portforward.com/) I would suggest going to the manufacturer's website to find instructions.
+
 ##  Log into Your Router
 
 The first step is to log in to your router's configuration page.  This can be done by typing your router's local IP address into your web browser.  For most home networks this is either `192.168.1.1` or `192.168.0.1`.  You can be sure by opening the command prompt in Windows.  To do this press the windows key and "R" at the same time to bring up the run dialogue box.  Type `cmd.exe`.  Once the command prompt open use comamnd
