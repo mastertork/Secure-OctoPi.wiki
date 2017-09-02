@@ -106,4 +106,4 @@ and/or
 sudo reboot -n
 ```
 
-**Next Step:[Port Forwarding](https://github.com/mastertork/Secure-OctoPi/wiki/Port-Forwarding)**
+**Next Step: [Port Forwarding](https://github.com/mastertork/Secure-OctoPi/wiki/Port-Forwarding)**
