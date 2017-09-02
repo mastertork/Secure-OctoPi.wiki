@@ -66,3 +66,6 @@ Then reboot and your **FINISHED!!**
 ```
 sudo reboot -n
 ```
+
+You should now be able to access your OctoPi from the web at `https://<yoursubdomain>.duckdns.org`
+The `https://` is the important part, as that will automagically select port `443` like we want it to :)
