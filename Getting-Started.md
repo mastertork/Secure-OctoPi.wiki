@@ -1,4 +1,3 @@
-## Getting Started
 Before pointing your Raspberry Pi internet facing, lets make sure it is up to date and secure.  
 
 Lets start by using SSH to access your OctoPi.  For Mac and Linux users you can simply open Terminal and type `ssh pi@octopi.local`.  For Windows users you will need to download [PuTTY](http://www.putty.org/).  Open PuTTY and type `octopi.local` in the Hostname box, then click Open at the bottom of the dialogue box.  You will be prompted initially asking if you trust this connection.  Click yes, then log in with the default username `pi` and password `raspberry`.
@@ -21,7 +20,7 @@ Once your Pi is up to date ensure that HAProxy is installed.
 sudo apt install haproxy
 ```
 
-###  Some Other Raspberry Pi Niceties
+##  Some Other Raspberry Pi Niceties
 
 Although not required I would recommend a couple further steps to get your Octopi all set up.  I do this for any install on my Raspberry Pi, not just OctoPi. Use the command
 ```
