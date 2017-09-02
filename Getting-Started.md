@@ -38,4 +38,4 @@ Next I will go to `Advanced Options` and choose `Memory Split`.  Memory split de
  
 When you are done choose `Finish`.  It will ask you to reboot, of course allow it, then log in via SSH again using username `pi` and the new password you just setup.
 
-**Next Step: [Getting Started](https://github.com/mastertork/Secure-OctoPi/wiki/Configuring-HAProxy)**
+**Next Step: [Configuring HAProxy](https://github.com/mastertork/Secure-OctoPi/wiki/Configuring-HAProxy)**
