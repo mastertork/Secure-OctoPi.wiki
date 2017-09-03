@@ -28,7 +28,7 @@ sudo raspi-config
 ```
 Within this dialogue you will find options to do a couple of things.
 
-First choose `Expand Filesystem`.  This will expand your file system to use your entire SD card.  By default when you flash your Octopi to the SD card it only uses ~2 GB of the available space, not allowing you to use your SD card to its full capacity.  So you see how this can be limiting if you have a 32 GB card installed.
+First choose `Advanced Options` and then `Expand Filesystem`.  This will expand your file system to use your entire SD card.  By default when you flash your Octopi to the SD card it only uses ~2 GB of the available space, not allowing you to use your SD card to its full capacity.  So you see how this can be limiting if you have a 32 GB card installed.
 
 Next choose `Change User Password`.  This is important for any Raspberry Pi, and even more so a Raspberry Pi that you point at the internet.  Choose a secure password.  This will be the password you use to login via SSH in the future with the username `pi`.
 
