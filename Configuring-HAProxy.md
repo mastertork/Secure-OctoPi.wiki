@@ -3,7 +3,7 @@ In my [haproxy.cfg](/mastertork/Secure-OctoPi/blob/master/haproxy.cfg) file it t
 
 Make your directory and `chmod 0` to remove permissions.  If this failed you `echo` will print it on your screen.  You may need to append `sudo` before the command if this fails.
 ```
-mkdir /var/empty && chmod 0 /var/empty || echo "Failed"
+sudo mkdir /var/empty && chmod 0 /var/empty || echo "Failed"
 ```
 
 ## Setup the Config File
